@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ForgeGrip for OCR, Ninja &amp; HYROX Gyms | Training and Competition Software</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <meta name="description" content="Program classes, score obstacle-course heats, time HYROX waves and put all of it on your gym's TVs. ForgeGrip is the coaching and competition app for OCR, Ninja Warrior, HYROX and DEKA gyms. Founding gyms are being onboarded now.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://forgegrip.app/gyms.html">
+  <meta property="og:title" content="ForgeGrip for OCR, Ninja &amp; HYROX Gyms">
+  <meta property="og:description" content="Program the class. Score the race. Put both on the wall. Founding gyms are being onboarded now.">
+  <meta property="og:image" content="https://forgegrip.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ForgeGrip for OCR, Ninja &amp; HYROX Gyms">
+  <meta name="twitter:description" content="Program the class. Score the race. Put both on the wall. Founding gyms are being onboarded now.">
+  <meta name="twitter:image" content="https://forgegrip.app/og-image.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,700;0,900;1,900&family=Epilogue:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV: landing page, so a short nav and one CTA -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><img src="nav-icon.png" alt="" class="logo-icon">Forge<span class="logo-grip">Grip</span><span class="logo-dot"></span></a>
+    <ul class="nav-links">
+      <li><a href="#training">Training</a></li>
+      <li><a href="#competitions">Competitions</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="athletes.html">For athletes</a></li>
+    </ul>
+    <a href="#apply" class="btn btn-nav">Apply now</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="s-black pad-sm" style="padding-top:150px;padding-bottom:90px;">
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-tag">
+          <span class="tag-pill"><span class="live-dot"></span>For OCR, Ninja, HYROX &amp; DEKA gyms</span>
+        </div>
+        <h1 class="hero-h" style="font-size:clamp(40px,5vw,68px);">
+          <span class="white">Program the class.<br>Score the race.</span><br>
+          <span class="teal">Put both on the wall.</span>
+        </h1>
+        <p class="hero-sub" style="max-width:560px;">ForgeGrip runs the training floor and the competition floor of an obstacle or hybrid-racing gym. Coaches publish the day's workout to every TV from their phone. Members log it and watch their numbers move. On event day the same app scores heats by obstacles cleared and times HYROX waves split by split.</p>
+        <div class="hero-ctas">
+          <a href="#apply" class="btn btn-primary">Apply as a founding gym →</a>
+          <a href="#competitions" class="btn btn-ghost">See competition scoring</a>
+        </div>
+        <div class="lp-proof">
+          <span>Live at The Wolf's Den since August 2026</span>
+          <span>79 product updates shipped</span>
+          <span>Founding gyms: onboarding fee waived</span>
+        </div>
+      </div>
+
+      <div class="hero-visual lp-visual">
+        <div class="score-card" style="box-shadow:14px 14px 0 rgba(6,182,212,0.35);border-color:rgba(255,255,255,0.2);">
+          <div class="score-head">
+            <span class="score-title">U-12 Heat · Live</span>
+            <span class="score-meta">13 obstacles · M/F split</span>
+          </div>
+          <div class="score-row"><span class="score-pos">1</span><span>Ava R.</span><span class="score-obs">13/13</span><span class="score-time">4:52</span></div>
+          <div class="score-row"><span class="score-pos">2</span><span>Leo M.</span><span class="score-obs">13/13</span><span class="score-time">5:10</span></div>
+          <div class="score-row"><span class="score-pos">3</span><span>Kai T.</span><span class="score-obs">12/13</span><span class="score-time">4:31</span></div>
+          <div class="score-row"><span class="score-pos">4</span><span>Mia S.</span><span class="score-obs">11/13</span><span class="score-time">5:45</span></div>
+          <div style="margin-top:14px;font-size:10px;color:rgba(255,255,255,0.4);letter-spacing:.06em;">Most obstacles wins · time breaks ties · illustrative data</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="s-cream pad">
+  <div class="container">
+    <h2 class="sec-h rev">Three systems,<br>none of them talk.</h2>
+    <div class="prob-grid rev d1">
+      <div class="prob-cell">
+        <div class="prob-icon">🧽</div>
+        <div class="prob-title">The workout lives on a whiteboard</div>
+        <div class="prob-desc">It gets erased on Friday. Nobody can tell you what was programmed last month, who did it, or how they did.</div>
+      </div>
+      <div class="prob-cell">
+        <div class="prob-icon">📋</div>
+        <div class="prob-title">Comp day runs on a clipboard</div>
+        <div class="prob-desc">Times on paper, obstacles counted by hand, results typed into a spreadsheet that night. Athletes ask "where did I place?" and wait.</div>
+      </div>
+      <div class="prob-cell">
+        <div class="prob-icon">📉</div>
+        <div class="prob-title">Members can't see progress</div>
+        <div class="prob-desc">They trained for twelve weeks for a race and have nothing that shows the work. That's the member who doesn't renew.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINING -->
+<section class="s-white pad" id="training">
+  <div class="container">
+    <div class="lp-split">
+      <h2 class="sec-h rev">The training floor</h2>
+      <p class="sec-sub rev d1">Everything a coach does before, during and after class, built around obstacle and hybrid training instead of adapted from a CrossFit or yoga tool.</p>
+    </div>
+    <div class="feat-grid rev d2">
+      <div class="feat-cell" style="--fc:var(--teal)">
+        <div class="feat-num">Workout builder</div>
+        <span class="feat-icon">🏗️</span>
+        <div class="feat-title">Write it the way you coach it</div>
+        <div class="feat-desc">Timed or untimed boards, For Time caps, AMRAP groups, sets and weight pyramids. Each exercise is scored the way it's actually done: reps, time, distance, weight × reps, makes and attempts, or pass/fail.</div>
+        <span class="feat-tag">Publish from your phone</span>
+      </div>
+      <div class="feat-cell" style="--fc:var(--gold)">
+        <div class="feat-num">Gym TVs</div>
+        <span class="feat-icon">📺</span>
+        <div class="feat-title">Every screen updates on publish</div>
+        <div class="feat-desc">Name each TV (Wall-1, Wall-2) and choose what it shows: the workout, the leaderboard, records, events, or a rotation. Runs on a Fire TV Stick, a tablet or any monitor with a browser. Screens pair once, so there's no password typed on the wall.</div>
+        <span class="feat-tag">Kiosk check-in included</span>
+      </div>
+      <div class="feat-cell" style="--fc:#7C3AED">
+        <div class="feat-num">Wall of Records</div>
+        <span class="feat-icon">🎖️</span>
+        <div class="feat-title">Gym records that stay up</div>
+        <div class="feat-desc">Coach-verified bests with male, female and youth divisions (Boys and Girls 5–10 and 11–14). Members search it from their phone. When a record falls, a celebration plays on every screen.</div>
+        <span class="feat-tag">Coach-verified</span>
+      </div>
+      <div class="feat-cell" style="--fc:var(--volt-d)">
+        <div class="feat-num">Exercise library</div>
+        <span class="feat-icon">🧗</span>
+        <div class="feat-title">Warped wall to sled push</div>
+        <div class="feat-desc">300+ movements across Ninja, OCR, HYROX stations, barbell and kettlebell. You choose which disciplines your gym offers and map your own moves to them, so a HYROX member's home screen shows HYROX work first.</div>
+        <span class="feat-tag">Your gym, your names</span>
+      </div>
+      <div class="feat-cell" style="--fc:var(--red)">
+        <div class="feat-num">Coach insight</div>
+        <span class="feat-icon">🧠</span>
+        <div class="feat-title">See who's stuck on what</div>
+        <div class="feat-desc">Members flag the movements that beat them. Coaches see a class heatmap by skill area (grip, balance, upper body) and message an athlete directly, with read receipts.</div>
+        <span class="feat-tag">Struggles → coaching</span>
+      </div>
+      <div class="feat-cell" style="--fc:var(--teal)">
+        <div class="feat-num">Families</div>
+        <span class="feat-icon">👨‍👩‍👧</span>
+        <div class="feat-title">One login for the whole family</div>
+        <div class="feat-desc">For youth programs: a parent manages every child's profile from one account, and a parent who only drops off can be set up without training.</div>
+        <span class="feat-tag">Built for kids' classes</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETITIONS -->
+<section class="s-cream pad" id="competitions">
+  <div class="container">
+    <div class="lp-split" style="margin-bottom:64px;">
+      <h2 class="sec-h rev">The competition floor</h2>
+      <p class="sec-sub rev d1">Host an obstacle comp, a HYROX-style race or a head-to-head night with the app your coaches already use on Tuesday.</p>
+    </div>
+
+    <div class="showcase-row rev d2">
+      <div class="showcase-shot">
+        <div class="score-card">
+          <div class="score-head">
+            <span class="score-title">Spring Throwdown</span>
+            <span class="score-meta">Scoring: obstacles, then time</span>
+          </div>
+          <div class="score-row"><span class="score-pos">1</span><span>J. Ortiz · Guest</span><span class="score-obs">10/10</span><span class="score-time">11:02</span></div>
+          <div class="score-row"><span class="score-pos">2</span><span>R. Chen</span><span class="score-obs">10/10</span><span class="score-time">11:40</span></div>
+          <div class="score-row"><span class="score-pos">3</span><span>D. Vega</span><span class="score-obs">9/10</span><span class="score-time">10:55</span></div>
+          <div style="margin-top:14px;font-size:10px;color:rgba(255,255,255,0.4);letter-spacing:.06em;">Illustrative data</div>
+        </div>
+      </div>
+      <div>
+        <div class="showcase-eyebrow">Obstacle course scoring</div>
+        <h3 class="showcase-title">Pick the rule.<br>The board ranks itself.</h3>
+        <p class="showcase-desc">Each event says how it's scored: fastest time, fastest time with obstacles breaking ties, most obstacles with time breaking ties, or score only. Give each age category its own course (U-7 runs 10 obstacles, U-12 runs 13), split boards male and female, and put the heat that's running on the TV.</p>
+        <p class="showcase-desc" style="margin-bottom:0;">Athletes from outside your gym are entered as guest competitors with their own sign-in code. They see their own placing, and they're already in the system next time they race with you.</p>
+      </div>
+    </div>
+
+    <div class="showcase-row rev-layout rev d2">
+      <div class="showcase-shot"><img src="shots/live-wave-tracking.png" alt="Marshal tap-timing screen showing wave 2 of 5 live"></div>
+      <div>
+        <div class="showcase-eyebrow">HYROX tap timing</div>
+        <h3 class="showcase-title">Marshals tap.<br>The server keeps time.</h3>
+        <p class="showcase-desc">Build the course (the standard 16-move HYROX sequence is the default), add singles, doubles or relay waves, and start the clock. Each marshal follows a wave on their phone and taps an athlete to the next segment. Splits are timed by the server, so two phones can't disagree.</p>
+        <p class="showcase-note">Shown with simulated event data.</p>
+      </div>
+    </div>
+
+    <div class="showcase-row rev d2">
+      <div class="showcase-shot"><img src="shots/live-event-display.png" alt="Big-screen venue display with live wave clocks and segment progress"></div>
+      <div>
+        <div class="showcase-eyebrow">Venue display</div>
+        <h3 class="showcase-title">The crowd watches<br>the race, live.</h3>
+        <p class="showcase-desc">A wall screen with the wave schedule, a progress bar for every athlete on course, a Finishing Soon panel and final standings. Afterwards each athlete gets their per-segment splits, and coaches can leave feedback on a specific run.</p>
+        <p class="showcase-note">Shown with simulated event data.</p>
+      </div>
+    </div>
+
+    <div class="check-list rev" style="max-width:780px;margin-top:8px;">
+      <div class="ci"><span class="ci-mark">✓</span><span><strong>Head-to-head matches</strong>: score round by round on a grid that matches your whiteboard, add competitors mid-match, and results post to members when you close it.</span></div>
+      <div class="ci"><span class="ci-mark">✓</span><span><strong>Outside races</strong>: log your team's Spartan and Tough Mudder results on a separate list from the events you host.</span></div>
+      <div class="ci"><span class="ci-mark">✓</span><span><strong>Results reach every competitor</strong>: members and guests see their latest placing on their home screen and every event they've done.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MEMBERS -->
+<section class="s-black pad">
+  <div class="container">
+    <div class="niche-inner">
+      <div>
+        <h2 class="sec-h sec-h-inv rev">What your members get</h2>
+        <p class="sec-sub sec-sub-inv rev d1" style="margin-bottom:18px;">A member who can see they're getting better keeps showing up. ForgeGrip gives every athlete in your gym a record of their training, at no extra work for your coaches.</p>
+        <p class="sec-sub sec-sub-inv rev d2"><a href="athletes.html" style="color:var(--teal);">See the athlete side →</a></p>
+      </div>
+      <div class="niche-cards rev d1">
+        <div class="nc"><div class="nc-icon">📈</div><div class="nc-title">Bests over time</div><div class="nc-desc">"6 → 9 since June" on every movement they track, with best set kept apart from total work.</div></div>
+        <div class="nc"><div class="nc-icon">🫀</div><div class="nc-title">Body map</div><div class="nc-desc">What they trained in the last 7, 30 or 90 days, and which major muscle groups got no work.</div></div>
+        <div class="nc"><div class="nc-icon">🎯</div><div class="nc-title">Where they stand</div><div class="nc-desc">Their best against your gym and published standards, from Beginner to Elite (adults only).</div></div>
+        <div class="nc"><div class="nc-icon">🔥</div><div class="nc-title">Streaks &amp; levels</div><div class="nc-desc">Weekly streaks, badges, ten levels and a monthly leaderboard that starts fresh each month.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW FOUNDING WORKS -->
+<section class="s-white pad">
+  <div class="container">
+    <h2 class="sec-h rev">How founding gyms start</h2>
+    <p class="sec-sub rev d1">We're taking on a small number of gyms and setting each one up by hand.</p>
+    <div class="steps rev d2">
+      <div class="step"><div class="step-n">1</div><div class="step-t">Apply</div><div class="step-d">Two minutes: your gym, your city, what you train and whether you host events.</div></div>
+      <div class="step"><div class="step-n">2</div><div class="step-t">Talk it through</div><div class="step-d">A call with the founder about your classes, your comps and your screens. You see the app running at a real gym and get pricing.</div></div>
+      <div class="step"><div class="step-n">3</div><div class="step-t">We set you up</div><div class="step-d">Your gym's colors, exercises, disciplines and TVs, configured for you. The onboarding fee is waived for founding gyms.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="s-cream pad" id="faq">
+  <div class="container">
+    <h2 class="sec-h rev">Questions owners ask</h2>
+    <div class="faq rev d1">
+      <details>
+        <summary>Do my members have to download an app?</summary>
+        <p>No. ForgeGrip runs in the phone's browser and can be added to the home screen like an app. Members can check in on a tablet at the front desk with a QR code.</p>
+      </details>
+      <details>
+        <summary>What hardware do the TVs need?</summary>
+        <p>Any screen that can open a web page: a Fire TV Stick, a tablet, a smart TV browser or a monitor with a small computer. There's no proprietary box to buy.</p>
+      </details>
+      <details>
+        <summary>Can athletes from other gyms compete at our events?</summary>
+        <p>Yes. Add them as guest competitors. They get a profile and a sign-in code, see their own results, and don't count as members of your gym.</p>
+      </details>
+      <details>
+        <summary>We do OCR and Ninja, not HYROX. Is this still for us?</summary>
+        <p>Yes. Obstacle-course scoring (obstacles cleared, per-category course sizes, the Spartan tiebreak rule) was built first, for an OCR and Ninja gym. HYROX timing came later. You switch on the disciplines you teach and rename them to match your gym.</p>
+      </details>
+      <details>
+        <summary>What does it cost?</summary>
+        <p>A monthly plan sized to your gym, with an annual option. Founding gyms have the onboarding fee waived. We go through pricing on the call, once we know what you run.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- APPLY -->
+<section class="s-teal" id="apply">
+  <div class="container">
+    <div class="wl-inner" style="max-width:760px;">
+      <h2 class="wl-h">Apply as a<br>founding gym</h2>
+      <p class="wl-sub" style="margin-bottom:0;">Tell us about your gym. We reply within a few days to set up a call.</p>
+
+      <form id="apply-form" class="lp-form" method="post" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="1d5e3581-a12f-4765-93b8-7c4c04a13dd1">
+        <input type="hidden" name="subject" value="ForgeGrip — Founding gym application">
+        <input type="hidden" name="from_name" value="ForgeGrip Gym Application">
+        <input type="hidden" name="role" value="gym">
+        <input type="hidden" name="disciplines" value="">
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+        <div><label for="g-gym">Gym name</label><input type="text" id="g-gym" name="gym_name" required autocomplete="organization"></div>
+        <div><label for="g-city">City</label><input type="text" id="g-city" name="city" required autocomplete="address-level2"></div>
+        <div><label for="g-name">Your name</label><input type="text" id="g-name" name="name" required autocomplete="name"></div>
+        <div><label for="g-email">Email</label><input type="email" id="g-email" name="email" required autocomplete="email"></div>
+
+        <fieldset class="full">
+          <legend>What do you train? <span class="opt">(pick any)</span></legend>
+          <div class="pick" data-collect="disciplines">
+            <label><input type="checkbox" value="OCR / Spartan"><span>OCR / Spartan</span></label>
+            <label><input type="checkbox" value="Ninja Warrior"><span>Ninja Warrior</span></label>
+            <label><input type="checkbox" value="HYROX"><span>HYROX</span></label>
+            <label><input type="checkbox" value="DEKA"><span>DEKA</span></label>
+            <label><input type="checkbox" value="Kids / youth"><span>Kids / youth</span></label>
+            <label><input type="checkbox" value="Other"><span>Other</span></label>
+          </div>
+        </fieldset>
+
+        <div>
+          <label for="g-events">Do you host competitions? <span class="opt">(optional)</span></label>
+          <select id="g-events" name="hosts_competitions">
+            <option value="">Choose one</option>
+            <option>Yes, regularly</option>
+            <option>A few a year</option>
+            <option>Not yet, but we want to</option>
+            <option>No</option>
+          </select>
+        </div>
+        <div>
+          <label for="g-size">Members <span class="opt">(optional)</span></label>
+          <select id="g-size" name="member_count">
+            <option value="">Choose one</option>
+            <option>Under 50</option>
+            <option>50–150</option>
+            <option>150–300</option>
+            <option>300+</option>
+          </select>
+        </div>
+
+        <button type="submit" class="lp-submit">Send my application →</button>
+        <div class="lp-err" id="apply-err">That didn't send. Try again, or email hello@forgegrip.app.</div>
+        <div class="lp-fine">We use this only to contact you about ForgeGrip.</div>
+      </form>
+      <div class="lp-ok" id="apply-ok">✓ Application received. We'll email you within a few days to set up a call.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-inner">
+      <div>
+        <a href="index.html" class="foot-logo"><img src="nav-icon.png" alt="" class="logo-icon">Forge<span class="grip">Grip</span><span class="logo-dot"></span></a>
+        <div class="foot-copy">© 2026 ForgeGrip · Built for obstacle athletes</div>
+      </div>
+      <div class="foot-links">
+        <a href="index.html">Home</a>
+        <a href="compete.html">Compete</a>
+        <a href="membership.html">Membership</a>
+        <a href="athletes.html">For athletes</a>
+        <a href="mailto:hello@forgegrip.app">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 60));
+
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('on'); });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.rev').forEach(el => obs.observe(el));
+
+  // Checkbox groups are joined into one hidden field so the email shows "HYROX, DEKA" on one line.
+  function collectPicks(form) {
+    form.querySelectorAll('[data-collect]').forEach(group => {
+      const vals = [...group.querySelectorAll('input:checked')].map(i => i.value);
+      form.querySelector(`input[type="hidden"][name="${group.dataset.collect}"]`).value = vals.join(', ');
+    });
+  }
+
+  document.getElementById('apply-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const form = e.target, btn = form.querySelector('.lp-submit'), err = document.getElementById('apply-err');
+    collectPicks(form);
+    btn.textContent = 'Sending…'; btn.disabled = true; err.style.display = 'none';
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form) });
+      const data = await res.json();
+      if (!data.success) throw new Error(data.message || 'failed');
+      form.style.display = 'none';
+      document.getElementById('apply-ok').style.display = 'block';
+    } catch {
+      btn.textContent = 'Send my application →'; btn.disabled = false; err.style.display = 'block';
+    }
+  });
+</script>
+<script src="src-tags.js" defer></script>
+</body>
+</html>

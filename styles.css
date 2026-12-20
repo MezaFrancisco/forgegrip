@@ -589,3 +589,70 @@ footer { background: var(--black); border-top: 1.5px solid rgba(255,255,255,0.08
   .role-btn:last-child { border-bottom: none; }
   .proof-inner { flex-direction: column; align-items: flex-start; gap: 16px; }
 }
+
+/* ── AUDIENCE LANDING PAGES (gyms.html, athletes.html), added 2026-12-20 ── */
+.lp-proof { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 30px; font-family: var(--font-m); font-size: 11px; letter-spacing: 0.04em; color: rgba(255,255,255,0.55); }
+.lp-proof span::before { content: '✓ '; color: var(--volt); }
+.status-row { display: grid; grid-template-columns: repeat(3, 1fr); border: 1.5px solid var(--ink); margin-top: 44px; }
+.status-cell { padding: 26px 24px; border-right: 1.5px solid var(--ink); background: var(--white); }
+.status-cell:last-child { border-right: none; }
+.status-tag { font-family: var(--font-m); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px; display: inline-block; padding: 3px 8px; border: 1px solid currentColor; }
+.status-tag.now { color: var(--teal-d); }
+.status-tag.next { color: var(--gold); }
+.status-title { font-family: var(--font-d); font-weight: 900; font-size: 22px; text-transform: uppercase; line-height: 1.05; margin-bottom: 8px; }
+.status-desc { font-size: 14px; color: var(--muted); line-height: 1.6; }
+.score-card { background: var(--black); color: var(--white); border: 1.5px solid var(--ink); box-shadow: 14px 14px 0 var(--cream2); padding: 22px; width: 100%; max-width: 440px; font-family: var(--font-m); }
+.score-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid rgba(255,255,255,0.12); padding-bottom: 12px; margin-bottom: 8px; }
+.score-title { font-family: var(--font-d); font-weight: 900; font-size: 22px; text-transform: uppercase; }
+.score-meta { font-size: 10px; color: rgba(255,255,255,0.45); letter-spacing: 0.08em; text-transform: uppercase; }
+.score-row { display: grid; grid-template-columns: 28px 1fr auto auto; gap: 12px; align-items: center; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,0.06); font-size: 13px; }
+.score-row:last-child { border-bottom: none; }
+.score-pos { color: var(--volt); font-weight: 500; }
+.score-obs { color: var(--teal); }
+.score-time { color: rgba(255,255,255,0.6); }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border: 1.5px solid var(--ink); margin-top: 44px; }
+.step { padding: 30px 26px; border-right: 1.5px solid var(--ink); }
+.step:last-child { border-right: none; }
+.step-n { font-family: var(--font-d); font-weight: 900; font-size: 44px; color: var(--teal-d); line-height: 1; margin-bottom: 12px; }
+.step-t { font-family: var(--font-d); font-weight: 900; font-size: 20px; text-transform: uppercase; margin-bottom: 8px; }
+.step-d { font-size: 14px; color: var(--muted); line-height: 1.6; }
+.faq { max-width: 780px; margin-top: 36px; border-top: 1.5px solid var(--ink); }
+.faq details { border-bottom: 1.5px solid var(--ink); padding: 20px 0; }
+.faq summary { font-family: var(--font-d); font-weight: 700; font-size: 19px; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; color: var(--teal-d); font-weight: 900; }
+.faq details[open] summary::after { content: '–'; }
+.faq p { font-size: 15px; color: var(--muted); line-height: 1.7; margin-top: 12px; }
+.lp-form { max-width: 720px; margin: 36px auto 0; background: var(--white); border: 1.5px solid var(--black); padding: 32px; text-align: left; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.lp-form .full { grid-column: 1 / -1; }
+.lp-form label, .lp-form legend { display: block; font-family: var(--font-m); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px; }
+.lp-form .opt { text-transform: none; letter-spacing: 0; color: var(--dim); }
+.lp-form fieldset { border: none; }
+.lp-form input[type=text], .lp-form input[type=email], .lp-form select {
+  width: 100%; font-family: var(--font-b); font-size: 15px; padding: 12px 14px;
+  border: 1.5px solid #CFC5B8; background: var(--white); color: var(--ink); border-radius: 0;
+}
+.lp-form input:focus, .lp-form select:focus { outline: none; border-color: var(--teal-d); }
+.pick { display: flex; flex-wrap: wrap; gap: 8px; }
+.pick label { margin: 0; text-transform: none; letter-spacing: 0; font-family: var(--font-b); font-size: 14px; color: var(--ink); cursor: pointer; }
+.pick input { position: absolute; opacity: 0; pointer-events: none; }
+.pick span { display: inline-block; padding: 8px 14px; border: 1.5px solid #CFC5B8; transition: all 0.15s; }
+.pick input:checked + span { border-color: var(--black); background: var(--black); color: var(--volt); }
+.pick input:focus-visible + span { outline: 2px solid var(--teal); outline-offset: 2px; }
+.lp-submit { grid-column: 1 / -1; font-family: var(--font-d); font-weight: 900; font-size: 18px; text-transform: uppercase; letter-spacing: 0.04em; padding: 16px; background: var(--teal); color: var(--black); border: 1.5px solid var(--black); cursor: pointer; transition: background 0.2s; }
+.lp-submit:hover { background: var(--volt); }
+.lp-fine { grid-column: 1 / -1; font-size: 12px; color: var(--dim); text-align: center; }
+.lp-ok { display: none; max-width: 720px; margin: 36px auto 0; padding: 28px; border: 1.5px solid var(--black); background: var(--volt); color: var(--black); font-weight: 600; text-align: center; }
+.lp-err { grid-column: 1 / -1; display: none; color: var(--red); font-size: 13px; text-align: center; }
+@media (max-width: 960px) {
+  .status-row, .steps { grid-template-columns: 1fr; }
+  .status-cell, .step { border-right: none; border-bottom: 1.5px solid var(--ink); }
+  .status-cell:last-child, .step:last-child { border-bottom: none; }
+}
+@media (max-width: 600px) {
+  .lp-form { grid-template-columns: 1fr; padding: 22px; }
+}
+.lp-split { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: end; margin-bottom: 44px; }
+.lp-split .sec-h { margin-bottom: 0; }
+@media (min-width: 961px) { .lp-visual { display: flex; justify-content: center; } }
+@media (max-width: 960px) { .lp-split { grid-template-columns: 1fr; } }

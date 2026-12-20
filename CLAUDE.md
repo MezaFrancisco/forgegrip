@@ -71,6 +71,22 @@ in that repo's planning docs turned out to be mockups:
 No pricing numbers added anywhere on these two pages, per instruction — Performance is labeled
 **Early Access** (matches `docs/DECISIONS.md` D-023), not priced.
 
+## Gyms &amp; Athletes landing pages (added 2026-12-20)
+
+`gyms.html` (founding-gym application) and `athletes.html` (athlete early access). Single CTA
+each, Web3Forms with the same access key; checkbox groups are joined into one hidden field by the
+inline script, and `src-tags.js` stamps the channel. Copy checked against `forgegrip-app`'s
+`CHANGELOG.md` and `docs/NOT-BUILT-TRACKER.md` (v1.22.0):
+- **Athletes page says plainly that solo training and the gym list are NOT live** (launch
+  Phase 3, D-055 #4). Don't flip them to "live" until they ship.
+- Left off on purpose: data export, sandbox/demo login, race calendar/band logging, "live in a
+  week" (tracker S1–S5), Ninja course builder (plan only), native apps, prices.
+- **`shots/athlete-profile.png` and `shots/rank-pack-standing.png` are mockups**, not the real app:
+  both show XP and Level 11+/"Alpha Wolf" (levels stop at 10, there's no XP), and rank-pack's
+  point values don't match the real rules. Not used on these pages. `membership.html` still
+  uses both.
+- The two score cards and the rank card are HTML mockups labeled "illustrative data".
+
 ## Open items (not resolved in this pass)
 
 - **Two competing logo concepts** exist: `logo/` (v2, "breaking free circles") vs
