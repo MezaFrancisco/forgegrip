@@ -8,7 +8,10 @@ has the full picture.
 
 ## What's here
 
-- `index.html`, `compete.html`, `membership.html` — the site. Each page is self-contained HTML
+- `index.html`, `compete.html`, `membership.html`, `athletes.html` — the site. **Since 2026-12-20
+  the homepage is gym-first** (gyms pay; D-055 targets gyms), with a volt strip under the hero
+  sending athletes to `athletes.html`. `gyms.html` is only a redirect to `/` that keeps `?src=`
+  tags, so older campaign links still work. The previous homepage is in git (`61074ea`). Each page is self-contained HTML
   (nav/footer/waitlist-form markup + the waitlist JS duplicated per page, since there's no build
   step to share it) but all link the same `styles.css`.
 - `styles.css` — shared design system (CSS vars, nav/footer, buttons, section/card components).
@@ -73,7 +76,9 @@ No pricing numbers added anywhere on these two pages, per instruction — Perfor
 
 ## Gyms &amp; Athletes landing pages (added 2026-12-20)
 
-`gyms.html` (founding-gym application) and `athletes.html` (athlete early access). Single CTA
+The gym page (now `index.html`, founding-gym application) and `athletes.html` (athlete early
+access). Plan cards on the homepage show limits from `Pricing-Strategy.md` but no prices. The
+Personal Trainer Mode "coming soon" block was kept from the old homepage. Single CTA
 each, Web3Forms with the same access key; checkbox groups are joined into one hidden field by the
 inline script, and `src-tags.js` stamps the channel. Copy checked against `forgegrip-app`'s
 `CHANGELOG.md` and `docs/NOT-BUILT-TRACKER.md` (v1.22.0):
